@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Emmanuel Frimpong 👋
 
-<!--
-**efrimpong822-a11y/efrimpong822-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 AI-Augmented Software Engineer | Automation Specialist
+I specialize in building high-velocity automation pipelines and AI data systems. I leverage agentic workflows to accelerate development cycles and ensure data integrity for ML models.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently building **Automated ETL Pipelines** and **AI Model Validators**.
+- 🌱 I’m mastering **RAG (Retrieval-Augmented Generation)** and **Vector Databases**.
+- 💬 Ask me about **Python, Playwright, or Machine Learning Data QA**.
+- 📫 Reach me at: **efrimpong822@gmail.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
